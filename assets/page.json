@@ -1,0 +1,53 @@
+{
+  "page": {
+    "components": [
+      {
+        "type": "banner",
+        "image": "https://picsum.photos/800/300",
+        "height": 180,
+        "padding": 16,
+        "radius": 16
+      },
+      {
+        "type": "carousel",
+        "images": [
+          "https://picsum.photos/800/301",
+          "https://picsum.photos/800/302",
+          "https://picsum.photos/800/303"
+        ],
+        "height": 200,
+        "autoPlay": true,
+        "padding": 12
+      },
+      {
+        "type": "grid",
+        "images": [
+          "https://picsum.photos/400/400?1",
+          "https://picsum.photos/400/400?2",
+          "https://picsum.photos/400/400?3",
+          "https://picsum.photos/400/400?4"
+        ],
+        "columns": 2,
+        "spacing": 10,
+        "padding": 16
+      },
+      {
+        "type": "text",
+        "value": "Welcome to AppDrop",
+        "size": 22,
+        "font": "default",
+        "weight": "bold",
+        "align": "center",
+        "padding": 16
+      },
+      {
+        "type": "video",
+        "url": "https://cdn.example.com/demo.mp4",
+        "autoPlay": false,
+        "loop": false,
+        "height": 250,
+        "padding": 16
+      }
+    ]
+  }
+}
